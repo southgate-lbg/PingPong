@@ -1,0 +1,15 @@
+{
+  "originHash" : "ca944bea4264c7c34a9fa3aa48df23248e3c6f1ee489c4b7a9a0c435fb0d9480",
+  "pins" : [
+    {
+      "identity" : "pingpongchild",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/southgate-lbg/PingPongChild.git",
+      "state" : {
+        "revision" : "135a1a02611779a9a418ccf7cba5aaf4cb815af7",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
